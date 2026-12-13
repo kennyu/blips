@@ -1,0 +1,18 @@
+{
+  "name": "@blips/plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun run esbuild.config.mjs production",
+    "dev": "bun run esbuild.config.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@blips/domain": "workspace:*"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.8.0"
+  }
+}

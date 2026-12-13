@@ -1,0 +1,18 @@
+[Unit]
+Description=Blips Background Worker
+After=network-online.target
+
+[Service]
+Type=simple
+# Point to your synced Obsidian vault (e.g. synced via `ob sync --continuous`)
+Environment=BLIPS_VAULT=%h/vault
+# Optional: path containing `claude` CLI if not in systemd's default PATH
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/.local/bin/blips-worker run
+# Optional external git history (replace ExecStart above if desired):
+# ExecStart=%h/.local/bin/blips-worker run --git-dir %h/.local/share/blips-vault.git
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

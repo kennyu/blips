@@ -1,0 +1,9 @@
+{
+  "id": "blips",
+  "name": "Blips",
+  "version": "0.1.0",
+  "minAppVersion": "1.6.0",
+  "description": "Keep what catches your attention and give it somewhere to grow — a calm vertical feed for living notes.",
+  "author": "Blips",
+  "isDesktopOnly": false
+}
